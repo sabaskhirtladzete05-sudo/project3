@@ -1,0 +1,261 @@
+export const PLATFORM_ORDER = ['Nintendo', 'Xbox', 'PlayStation', 'PC', 'Mobile'];
+
+export const STATUSES = ['დასახური', 'ვთამაშობ', 'დახურული', 'ონლაინ'];
+
+const svgCover = (title, sub, c1, c2) =>
+  `data:image/svg+xml;utf8,${encodeURIComponent(
+    `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${c1}"/><stop offset="100%" stop-color="#070a12"/></linearGradient></defs>
+      <rect width="600" height="340" fill="url(#g)"/>
+      <circle cx="515" cy="70" r="120" fill="${c2}" opacity="0.16"/>
+      <text x="34" y="160" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="44" font-weight="800">${title}</text>
+      <text x="36" y="212" fill="${c2}" font-family="system-ui,sans-serif" font-size="22" font-weight="600">${sub}</text>
+    </svg>`
+  )}`;
+
+export const PLATFORM_PRESETS = [
+  {
+    title: 'The Legend of Zelda: Tears of the Kingdom',
+    platform: 'Nintendo',
+    status: 'დასახური',
+    rating: 10,
+    coverUrl:
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpNssmsJIFbEygHiIxwyTLuWgSgghkFz18dj3Ce6mTEfKn4ZHD4znbOObCmfM2EvYzpL4dzpfUXdm36Z3s01E-c4fJuPdU_DQyjROFJA&s=10',
+    notes: 'Adventure',
+  },
+  {
+    title: 'Mario Kart 8 Deluxe',
+    platform: 'Nintendo',
+    status: 'ონლაინ',
+    rating: 9,
+    coverUrl: 'https://m.media-amazon.com/images/I/71jZAGKRAQL._AC_UF894,1000_QL80_.jpg',
+    notes: 'Arcade Racing',
+  },
+  {
+    title: 'Metroid Dread',
+    platform: 'Nintendo',
+    status: 'დასახური',
+    rating: 9,
+    coverUrl:
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcpDZOyLKDljjz8tmrrDlGFyrfSg16uQLjgsbo6SgAWWEWo7wE8yrfLBTmb1KkP8T_CvDJNlBFz_HvOVDNO8xwfEF0vf3SqXHNevqj4Q&s=10',
+    notes: 'Action Platformer',
+  },
+  {
+    title: 'Super Smash Bros. Ultimate',
+    platform: 'Nintendo',
+    status: 'ონლაინ',
+    rating: 9,
+    coverUrl: 'https://i.ytimg.com/vi/wtUS61rXF4M/maxresdefault.jpg',
+    notes: 'Arena Fighting',
+  },
+  {
+    title: 'Grand Theft Auto VI',
+    platform: 'Xbox',
+    status: 'დასახური',
+    rating: 10,
+    coverUrl:
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjPPvfSGG4hKbkO7-eDd1KQXaERaOjG6SiTUUCniWRJehZhs2O_wOMIcF-&s=10',
+    notes: 'Action / Open World',
+  },
+  {
+    title: 'EA Sports UFC 5',
+    platform: 'Xbox',
+    status: 'ვთამაშობ',
+    rating: 0,
+    coverUrl:
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWyrcPqbkkpw3ZN14whyFItZKirRQmquzQFoR-dy8qwHNYka-cGIagFq1O&s=10',
+    notes: 'MMA / Sports',
+  },
+  {
+    title: 'Forza Horizon 5',
+    platform: 'Xbox',
+    status: 'დასახური',
+    rating: 9,
+    coverUrl: ('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzBSBBtz6jv7XTfy54te-qKHhoz5F5G1b4fAPcDwe88ex9RFOKASiRbDCC&s=10'),
+    notes: 'Open World Racing',
+  },
+  {
+    title: 'Halo Infinite',
+    platform: 'Xbox',
+    status: 'ონლაინ',
+    rating: 8,
+    coverUrl: ('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgZWr-v27h_gFRmwgb1RusQjU1Sz_LPW29tfkfr07aZA&s=10'),
+    notes: 'Sci-Fi Shooter',
+  },
+  {
+    title: 'Red Dead Redemption 2',
+    platform: 'Xbox',
+    status: 'დახურული',
+    rating: 10,
+    coverUrl: ('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPhCRrOTeirpsj5y9mw3RA6IdBgTlsOIizDHQPa7PHRw&s=10'),
+    notes: 'Story / Open World',
+  },
+  {
+    title: 'Gears 5',
+    platform: 'Xbox',
+    status: 'დასახური',
+    rating: 8,
+    coverUrl: ('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGh0Re9A25wD_XrjbNPbAKgH0fmQwlZpQGdc4vbKQ_8w&s=10'),
+    notes: 'Third-Person Shooter',
+  },
+  {
+    title: 'Starfield',
+    platform: 'Xbox',
+    status: 'დასახური',
+    rating: 8,
+    coverUrl: ('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm8FsEGHc6iDEmo5JPHhP7yE0uLSobS6-g2K8eHWrN9g&s=10'),
+    notes: 'Space RPG',
+  },
+  {
+    title: 'God of War Ragnarök',
+    platform: 'PlayStation',
+    status: 'დასახური',
+    rating: 10,
+    coverUrl: ('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyDJ2UZj8Vqrhes0ztBSZK3ufL5TzgP6STkQ9apR5bdQ&s'),
+    notes: 'Action RPG',
+  },
+  {
+    title: 'Marvel’s Spider-Man 2',
+    platform: 'PlayStation',
+    status: 'დახურული',
+    rating: 9,
+    coverUrl: ('https://cdn1.epicgames.com/offer/b2818b59c0bb420e9647983dfd254931/EGS_Octopus_InsomniacGamesNixxesSoftware_S1_2560x1440-f27da78f484626718d1e22e7d6950ca5'),
+    notes: 'Action Adventure',
+  },
+  {
+    title: 'Ghost of Tsushima',
+    platform: 'PlayStation',
+    status: 'დახურული',
+    rating: 10,
+    coverUrl: ('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-a7ipohiuJD4ZraPMxrwibyNt1DqqcnULyYPeC9Euuw&s=10'),
+    notes: 'Samurai Action',
+  },
+  {
+    title: 'The Last of Us Part II',
+    platform: 'PlayStation',
+    status: 'დასახური',
+    rating: 9,
+    coverUrl: ('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrQQcam7WM-Bdt0O20xjtWpulnFfsrzMhpLSDzfrSrrQ&s=10'),
+    notes: 'Survival Story',
+  },
+  {
+    title: 'Cyberpunk 2077',
+    platform: 'PC',
+    status: 'ვთამაშობ',
+    rating: 9,
+    coverUrl: ('https://upload.wikimedia.org/wikipedia/en/9/9f/Cyberpunk_2077_box_art.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original'),
+    notes: 'Open World RPG',
+  },
+  {
+    title: 'Counter-Strike 2',
+    platform: 'PC',
+    status: 'ონლაინ',
+    rating: 8,
+    coverUrl: ('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4k9pznX824KxVzJwh0HCKGH65NMl5Xsbhv8_2iVwOPN3-A_MpMajJz2bd&s=10'),
+    notes: 'Competitive Shooter',
+  },
+  {
+    title: 'The Witcher 3',
+    platform: 'PC',
+    status: 'დახურული',
+    rating: 10,
+    coverUrl: ('https://upload.wikimedia.org/wikipedia/commons/0/0b/The_Witcher_3_-_Standard_Edition_Unboxing_%28Official_Trailer%29_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original'),
+    notes: 'Story RPG',
+  },
+  {
+    title: 'Valorant',
+    platform: 'PC',
+    status: 'ონლაინ',
+    rating: 8,
+    coverUrl: ('https://upload.wikimedia.org/wikipedia/commons/f/fc/Valorant_logo_-_pink_color_version.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original'),
+    notes: 'Tactical Shooter',
+  },
+  {
+    title: 'Elden Ring',
+    platform: 'PC',
+    status: 'დასახური',
+    rating: 10,
+    coverUrl: ('https://image.api.playstation.com/vulcan/ap/rnd/202110/2000/YMUoJUYNX0xWk6eTKuZLr5Iw.jpg'),
+    notes: 'Soulslike / Open World',
+  },
+  {
+    title: 'BeamNG.drive',
+    platform: 'PC',
+    status: 'ვთამაშობ',
+    rating: 9,
+    coverUrl: ('https://upload.wikimedia.org/wikipedia/en/2/2b/BeamNG.drive_key_art_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original'),
+    notes: 'Physics / Driving',
+  },
+  {
+    title: 'Minecraft',
+    platform: 'PC',
+    status: 'ონლაინ',
+    rating: 9,
+    coverUrl: ('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScTnaA2XgJIWUt31GVMdX9ZhYUV4i3QwFIhAbmGkPGag&s'),
+    notes: 'Survival / Multiplayer',
+  },
+  {
+    title: 'Hogwarts Legacy',
+    platform: 'PC',
+    status: 'დასახური',
+    rating: 8,
+    coverUrl: ('https://store-images.s-microsoft.com/image/apps.11179.13814785456466922.4e78e496-4e8c-4f2c-93df-55ea1fa48e05.0d64da1c-8197-4d17-ba47-9e7494b62f6e'),
+    notes: 'Open World Fantasy',
+  },
+  {
+    title: 'EA Sports FC 25',
+    platform: 'PC',
+    status: 'ონლაინ',
+    rating: 8,
+    coverUrl: ('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTrv2zhYi1mJP-gpIpvemZNcF4Rbj8sCkitfIiSdyfCSFAR2USKBxqZew&s=10'),
+    notes: 'Football',
+  },
+  {
+    title: 'Genshin Impact',
+    platform: 'Mobile',
+    status: 'დასახური',
+    rating: 8,
+    coverUrl: ('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSrSCsqQ5ko51YuA1rqFHXRiW1lT24Agq7Fcuz17azKyfU0WKetZp7bbKz&s=10'),
+    notes: 'Cross-platform',
+  },
+  {
+    title: 'PUBG Mobile',
+    platform: 'Mobile',
+    status: 'ონლაინ',
+    rating: 8,
+    coverUrl: ('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO37TmC6Nmc1c-_RJPwasSDQx9elbqRnknaKe007Haaw&s'),
+    notes: 'Squad Shooter',
+  },
+  {
+    title: 'Call of Duty: Mobile',
+    platform: 'Mobile',
+    status: 'ონლაინ',
+    rating: 8,
+    coverUrl: ('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsD_47Fq__2gjkG_GiPUVLAD_dwH9w9v016w7Hc1eE9Q&s'),
+    notes: 'Arena / Battle Royale',
+  },
+  {
+    title: 'EA Sports FC Mobile',
+    platform: 'Mobile',
+    status: 'ვთამაშობ',
+    rating: 7,
+    coverUrl: ('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfHNaiuLQxe2fsJresv-WjNostfgxuXSvzVicmgPXsMw&s'),
+    notes: 'Sports',
+  },
+  {
+    title: 'Brawl Stars',
+    platform: 'Mobile',
+    status: 'ონლაინ',
+    rating: 8,
+    coverUrl: ('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUf6GLfpIzDLjKPEsnxdnnewn1FjyDhsNAeRDwTgANlvLFwQTVyjqIG9U&s=10'),
+    notes: '3v3 Action',
+  },
+  {
+    title: 'eFootball',
+    platform: 'Mobile',
+    status: 'ონლაინ',
+    rating: 7,
+    coverUrl: ('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAbG9x81qIEmEJWEHFspa6G2bq_JhO-OOrrXpdIGl8ww&s=10'),
+    notes: 'Sports',
+  },
+];
